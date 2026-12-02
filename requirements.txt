@@ -1,0 +1,8 @@
+streamlit
+pymupdf
+sentence-transformers
+chromadb
+rank-bm25
+sympy
+numpy
+pandas
